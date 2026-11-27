@@ -2187,6 +2187,16 @@ body{font-family:'BanglaNum','Noto Sans Bengali',system-ui,sans-serif}
   .hg-name{font-size:1.5rem}
   .hg-avatar{width:68px;height:68px}
 }
+/* v48_5 — হেডার মাঝখানে, থিম বাটন ছোট */
+.site-header{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:22px 16px 8px;position:relative}
+.sh-icon{width:44px;height:44px;font-size:22px}
+.sh-txt{text-align:center;width:100%}
+.site-logo{font-size:1.15rem}
+.site-address{font-size:.72rem}
+.sh-theme{position:absolute;top:12px;right:12px;width:30px;height:30px;border-radius:10px;font-size:14px;padding:0}
+.sh-meta{width:100%;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:6px 2px 0}
+.sh-meta .site-meta-row,.sh-meta .site-teacher{justify-content:center;flex-wrap:wrap;text-align:center}
+@media(min-width:900px){.site-header{padding-top:24px}.sh-theme{top:16px;right:8px}}
 </style>
 </head>
 <body>
@@ -2328,7 +2338,6 @@ body{font-family:'BanglaNum','Noto Sans Bengali',system-ui,sans-serif}
 
   <!-- HEADER -->
   <div class="site-header">
-    <div class="sh-icon">🎓</div>
     <div class="sh-txt">
       <div class="site-logo">তৌফিক প্রাইভেট সেন্টার</div>
       <div class="site-address">সাহেবনগর (হাজ্বী মার্কেট), গাংনী, মেহেরপুর</div>
