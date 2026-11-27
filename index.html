@@ -4,6 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>TPC — শিক্ষার্থী অ্যাপ</title>
+<link rel="manifest" href="student.webmanifest">
+<link rel="apple-touch-icon" href="student-apple-touch-icon.png">
+<link rel="icon" type="image/png" href="student-icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TPC ছাত্র">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <script>try{var _t=localStorage.getItem("tpc_theme");document.documentElement.setAttribute("data-th",_t==="day"?"day":"night")}catch(e){document.documentElement.setAttribute("data-th","night")}</script>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@400;500;600;700;800&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -7381,5 +7388,6 @@ async function smLoadMyProblems() {
 }
 
 </script>
+<script>if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0){window.addEventListener('load',function(){navigator.serviceWorker.register('student-sw.js').catch(function(){})})}</script>
 </body>
 </html>

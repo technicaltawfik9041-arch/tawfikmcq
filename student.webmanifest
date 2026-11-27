@@ -1,0 +1,17 @@
+{
+  "name": "তৌফিক প্রাইভেট সেন্টার — শিক্ষার্থী",
+  "short_name": "TPC ছাত্র",
+  "description": "তৌফিক প্রাইভেট সেন্টারের শিক্ষার্থী অ্যাপ",
+  "lang": "bn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a1630",
+  "theme_color": "#0a1630",
+  "icons": [
+    {"src": "student-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "student-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "student-icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
